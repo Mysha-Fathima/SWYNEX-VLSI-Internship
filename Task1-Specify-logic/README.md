@@ -89,7 +89,8 @@ The practice data has no clock column, so these are my own assumptions for the n
 
 **Evidence**
 
-PASTE_SCREENSHOT_HERE
+<img width="673" height="512" alt="image" src="https://github.com/user-attachments/assets/f3818245-fd3c-45c9-ba4b-acb871cba359" />
+
 
 ---
 
