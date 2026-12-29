@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,Excel row 9
+T02,Missing input,INVALID,INVALID,PASS,Excel row 19
+T03,Constraint violation,INVALID,INVALID,PASS,Excel row 20
