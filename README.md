@@ -19,7 +19,7 @@ This repo has my work for the SWYNEX VLSI Design Internship. I am building a sma
 | Task | Topic | Folder | Status |
 |---|---|---|---|
 | 1 | Specify logic | [Task 1](Task1-Specify-logic/README.md) | ✅ Completed |
-| 2 | Write Verilog | - | ⏳ Upcoming |
+| 2 | Write Verilog | [Task 2](Task2-Write-Verilog/README.md) | ✅ Completed |
 | 3 | Simulate testbench | - | ⏳ Upcoming |
 | 4 | Document timing and results | - | ⏳ Upcoming |
 
